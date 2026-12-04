@@ -160,6 +160,7 @@ export function ConversationOverviewContextMenu({
   const ref = useClickOutsideElement<HTMLUListElement>(
     onClose,
     ignoreOutsideClickRef,
+    isOpen,
   );
   const [portalStyle, setPortalStyle] = useState<React.CSSProperties>();
   const { t } = useTranslation("openhands");
