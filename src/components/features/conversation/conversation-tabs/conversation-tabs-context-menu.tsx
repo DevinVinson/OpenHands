@@ -114,8 +114,11 @@ export function ConversationTabsContextMenu({
     conversationId,
     CONVERSATION_TABS_MENU_LOCAL_STORAGE_KEYS,
   );
-  const { selectedTab, isRightPanelShown, setSelectedTab } =
-    useConversationStore();
+  const selectedTab = useConversationStore((state) => state.selectedTab);
+  const isRightPanelShown = useConversationStore(
+    (state) => state.isRightPanelShown,
+  );
+  const setSelectedTab = useConversationStore((state) => state.setSelectedTab);
 
   const { navigateToTab } = useSelectConversationTab();
 
